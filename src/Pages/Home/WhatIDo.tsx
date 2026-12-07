@@ -2,6 +2,8 @@ import { Typography } from "@mui/material";
 import ModiiMap from "../../assets/ProjectScreenshots/ModiMap.png";
 import Storybook from "../../assets/ProjectScreenshots/StorybookScreenshot.png";
 import RateDrawer from "../../assets/ProjectScreenshots/RateDrawer.png";
+import DeckGLVisualization from "../../assets/ProjectScreenshots/DeckGLVisualization.png";
+import EnforcementDashboard from "../../assets/ProjectScreenshots/EnforcementDashboard.png";
 import MiroDesigns from "../../assets/ProjectScreenshots/MiroDesigns.png";
 import CodeDesign from "../../assets/ProjectScreenshots/CodeDesign.png";
 import EventCreation from "../../assets/ProjectScreenshots/EventCreation.png";
@@ -83,7 +85,7 @@ export default function WhatIDo({ isMobile }: { isMobile: boolean }) {
           }}
         >
           <Typography variant={"h4"} style={{ textDecoration: "underline" }}>
-            {"Data Entry:"}
+            {"Data Visualization:"}
           </Typography>
           <Typography variant={"overline"} fontSize={"16px"}>
             {"From Modii"}
@@ -91,22 +93,23 @@ export default function WhatIDo({ isMobile }: { isMobile: boolean }) {
           <div
             style={{
               display: "flex",
-              flexDirection: isMobile ? "column" : "row",
+              flexDirection: "column",
             }}
           >
             <img
-              src={RateDrawer}
-              height={"500px"}
-              style={{
-                borderRadius: "10px",
-                marginRight: isMobile ? undefined : "auto",
-                margin: isMobile ? "auto auto 16px auto" : "0 auto 0 0",
-              }}
+              src={DeckGLVisualization}
+              width={"100%"}
+              style={{ borderRadius: "10px" }}
             />
             <img
-              src={EventCreation}
-              width={isMobile ? "100%" : "50%"}
-              style={{ borderRadius: "10px", marginBottom: "auto" }}
+              src={EnforcementDashboard}
+              width={isMobile ? "100%" : "75%"}
+              style={{
+                borderRadius: "10px",
+                marginLeft: "auto",
+                marginRight: "auto",
+                marginTop: "8px",
+              }}
             />
           </div>
         </div>
@@ -144,3 +147,42 @@ export default function WhatIDo({ isMobile }: { isMobile: boolean }) {
     </div>
   );
 }
+
+/*
+<div
+          style={{
+            width: isMobile ? "100%" : "45%",
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
+          }}
+        >
+          <Typography variant={"h4"} style={{ textDecoration: "underline" }}>
+            {"Data Entry:"}
+          </Typography>
+          <Typography variant={"overline"} fontSize={"16px"}>
+            {"From Modii"}
+          </Typography>
+          <div
+            style={{
+              display: "flex",
+              flexDirection: isMobile ? "column" : "row",
+            }}
+          >
+            <img
+              src={RateDrawer}
+              height={"500px"}
+              style={{
+                borderRadius: "10px",
+                marginRight: isMobile ? undefined : "auto",
+                margin: isMobile ? "auto auto 16px auto" : "0 auto 0 0",
+              }}
+            />
+            <img
+              src={EventCreation}
+              width={isMobile ? "100%" : "50%"}
+              style={{ borderRadius: "10px", marginBottom: "auto" }}
+            />
+          </div>
+        </div>
+*/

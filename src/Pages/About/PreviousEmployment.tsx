@@ -36,48 +36,48 @@ export default function PreviousEmployment({
         ? generateMobileWorkExperience(
             "Modii",
             ModiiLogo,
-            "Lead Front End Software Engineer"
+            "Full Stack Software Engineer",
           )
         : generateWorkExperience(
             "Modii",
             ModiiLogo,
-            "Lead Front End Software Engineer"
+            "Full Stack Software Engineer",
           )}
 
       {isMobile
         ? generateMobileWorkExperience(
             "Nutrien Ag Solutions",
             NutrienLogo,
-            "Software Engineer"
+            "Software Engineer",
           )
         : generateWorkExperience(
             "Nutrien Ag Solutions",
             NutrienLogo,
-            "Software Engineer"
+            "Software Engineer",
           )}
 
       {isMobile
         ? generateMobileWorkExperience(
             "Parsons Corporation",
             ParsonsLogo,
-            "Software Engineer"
+            "Software Engineer",
           )
         : generateWorkExperience(
             "Parsons Corporation",
             ParsonsLogo,
-            "Software Engineer"
+            "Software Engineer",
           )}
 
       {isMobile
         ? generateMobileWorkExperience(
             "Compassion International",
             CompassionLogo,
-            "Software Developer Intern"
+            "Software Developer Intern",
           )
         : generateWorkExperience(
             "Compassion International",
             CompassionLogo,
-            "Software Developer Intern"
+            "Software Developer Intern",
           )}
     </div>
   );

@@ -12,8 +12,9 @@ import { retrieveIsMobile } from "../../redux/reduxSelectors";
 import { useTheme } from "@mui/material";
 import HomeFooter from "../Home/HomeFooter";
 import { LeftMargin } from "../../types/PortfolioTypes";
+import GrowthInFullStack from "./GrowthInFullStack";
 
-const description = `   Driven by a desire for excellence, I'm a front end software engineer passionate about creating innovative user experiences with rock-solid engineering that exceed expectations! I'm skilled in React, React Native, and Typescript, with additional experience in back-end programming languages such as Golang, Java, and C++. I am known for being a reliable, hard-working, quick learning engineer capable of taking the lead on development teams to solve complex problems and building a friendly and collaborative environment for engineers working towards common goals.`;
+const description = `   Driven by a desire for excellence, I'm a front end software engineer passionate about creating innovative user experiences with rock-solid engineering that exceed expectations! I'm skilled in React, React Native, and Typescript, with additional experience in back-end programming languages such as Python and Golang. I am known for being a reliable, hard-working, quick learning engineer capable of taking the lead on development teams to solve complex problems and building a friendly and collaborative environment for engineers working towards common goals.`;
 export default function About() {
   const theme = useTheme();
   const editor = useRef(null);
@@ -56,6 +57,8 @@ export default function About() {
         </div>
 
         <DesignPassion theme={theme} />
+
+        <GrowthInFullStack theme={theme} />
 
         <BeyondSoftware isMobile={isMobile} theme={theme} />
 

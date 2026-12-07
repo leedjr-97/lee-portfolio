@@ -29,7 +29,7 @@ export default function ContactMenu() {
             onClick={() => {
               window.open(
                 "https://www.linkedin.com/in/edward-lee-frontend-engineer/",
-                "_blank"
+                "_blank",
               );
             }}
             style={{ marginBottom: "8px" }}
@@ -40,7 +40,7 @@ export default function ContactMenu() {
           </ListItemButton>
         </Tooltip>
 
-        <Tooltip title={"Github Profile"} placement={"right"}>
+        {/* <Tooltip title={"Github Profile"} placement={"right"}>
           <ListItemButton
             onClick={() => {
               window.open("https://github.com/leedjr-97", "_blank");
@@ -51,7 +51,7 @@ export default function ContactMenu() {
               <img src={GithubLogo} width={40} />
             </ListItemIcon>
           </ListItemButton>
-        </Tooltip>
+        </Tooltip> */}
 
         <Tooltip title={"Copy Email Address"} placement={"right"}>
           <ListItemButton
