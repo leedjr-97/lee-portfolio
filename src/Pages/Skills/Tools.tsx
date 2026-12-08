@@ -8,8 +8,8 @@ const FigmaSvg =
   "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg";
 const DockerSvg =
   "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-plain.svg";
-const AWSSvg =
-  "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg";
+// const AWSSvg =
+//   "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg";
 const FirebaseSvg =
   "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-plain-wordmark.svg";
 const DbeaverSvg =
@@ -41,12 +41,12 @@ export default function Tools({ isMobile }: { isMobile: boolean }) {
         title: "Docker",
         needsTitle: true,
       },
-      {
-        svg: AWSSvg,
-        size: isMobile ? 75 : 125,
-        title: "AWS",
-        needsTitle: false,
-      },
+      // {
+      //   svg: AWSSvg,
+      //   size: isMobile ? 75 : 125,
+      //   title: "AWS",
+      //   needsTitle: false,
+      // },
       {
         svg: FirebaseSvg,
         size: isMobile ? 75 : 125,
