@@ -1,6 +1,6 @@
 import { IconButton, ListItemIcon, Typography } from "@mui/material";
 import LinkedInLogo from "../../assets/LinkedIn-Logos/LI-In-Bug.png";
-import GithubLogo from "../../assets/github-mark/github-mark-white.svg";
+// import GithubLogo from "../../assets/github-mark/github-mark-white.svg";
 import FileOpenIcon from "@mui/icons-material/FileOpen";
 import ResumePDF from "../../assets/Mine/EdwardLeeFrontEndEngineer.pdf";
 import "./HomeFooter.css";
@@ -39,7 +39,7 @@ export default function HomeFooter({
             onClick={() => {
               window.open(
                 "https://www.linkedin.com/in/edward-lee-frontend-engineer/",
-                "_blank"
+                "_blank",
               );
             }}
           >
@@ -48,7 +48,7 @@ export default function HomeFooter({
             </ListItemIcon>
           </IconButton>
 
-          <IconButton
+          {/* <IconButton
             onClick={() => {
               window.open("https://github.com/leedjr-97", "_blank");
             }}
@@ -56,7 +56,7 @@ export default function HomeFooter({
             <ListItemIcon style={{ justifyContent: "center" }}>
               <img src={GithubLogo} width={40} />
             </ListItemIcon>
-          </IconButton>
+          </IconButton> */}
 
           <IconButton
             onClick={() => {

@@ -1,12 +1,12 @@
 import { Typography } from "@mui/material";
 import ModiiMap from "../../assets/ProjectScreenshots/ModiMap.png";
 import Storybook from "../../assets/ProjectScreenshots/StorybookScreenshot.png";
-import RateDrawer from "../../assets/ProjectScreenshots/RateDrawer.png";
+// import RateDrawer from "../../assets/ProjectScreenshots/RateDrawer.png";
 import DeckGLVisualization from "../../assets/ProjectScreenshots/DeckGLVisualization.png";
 import EnforcementDashboard from "../../assets/ProjectScreenshots/EnforcementDashboard.png";
 import MiroDesigns from "../../assets/ProjectScreenshots/MiroDesigns.png";
 import CodeDesign from "../../assets/ProjectScreenshots/CodeDesign.png";
-import EventCreation from "../../assets/ProjectScreenshots/EventCreation.png";
+// import EventCreation from "../../assets/ProjectScreenshots/EventCreation.png";
 import { LeftMargin } from "../../types/PortfolioTypes";
 
 export default function WhatIDo({ isMobile }: { isMobile: boolean }) {

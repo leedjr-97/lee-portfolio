@@ -1,6 +1,6 @@
 import { List, ListItemButton, ListItemIcon, Tooltip } from "@mui/material";
 import LinkedInLogo from "../../assets/LinkedIn-Logos/LI-In-Bug.png";
-import GithubLogo from "../../assets/github-mark/github-mark-white.svg";
+// import GithubLogo from "../../assets/github-mark/github-mark-white.svg";
 import EmailRoundedIcon from "@mui/icons-material/EmailRounded";
 import FileOpenIcon from "@mui/icons-material/FileOpen";
 import ResumePDF from "../../assets/Mine/EdwardLeeFrontEndEngineer.pdf";
